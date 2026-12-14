@@ -1,6 +1,6 @@
 # Core Epoch Kenosis Models
 
-Core Epoch builds [Kenosis](https://coreepoch.dev/kenosis/), a Rust quantizer. Quantized models often shrink file size at the cost of accuracy or speed. Kenosis models are smaller than the originals, keep accuracy near the original, and run **faster** on CPU with no retraining. Each ships as an open-weight standard `.onnx` file that runs on CPU in both ONNX Runtime and OpenVINO.
+Core Epoch builds [Kenosis](https://coreepoch.dev/kenosis/), a Rust quantizer, and Kenosis Runtime, a Rust CPU runtime. Quantized models often shrink file size at the cost of accuracy or speed. Published Kenosis models are smaller than the originals, keep accuracy near the original, and run **faster** on CPU with no retraining. Each model below ships as an open-weight standard `.onnx` file that runs on CPU in both ONNX Runtime and OpenVINO.
 
 | Model | Task | Accuracy vs. Original | Size (Kenosis vs. Original) | ONNX Runtime speed (1t / 4t) | OpenVINO speed (1t / 4t) |
 |---|---|---|---|---|---|
@@ -11,8 +11,8 @@ Core Epoch builds [Kenosis](https://coreepoch.dev/kenosis/), a Rust quantizer. Q
 
 Speeds are measured against the original model on a CPU with AVX-VNNI. Accuracy above is measured in ONNX Runtime (each model card also lists OpenVINO).
 
-Benchmarks and contact: [coreepoch.dev/kenosis](https://coreepoch.dev/kenosis/) · contact@coreepoch.dev
+CPU benchmarks for Kenosis Runtime: [CoreEpoch/kenosis-runtime-benchmarks](https://github.com/CoreEpoch/kenosis-runtime-benchmarks) · [coreepoch.dev/kenosis](https://coreepoch.dev/kenosis/) · contact@coreepoch.dev
 
 ## License
 
-This index is [Apache-2.0](LICENSE). Each repository's licenses (see its `LICENSE`, any `NOTICE` file, and any bundled third-party license files) cover the published repository files only and grant no rights in Kenosis, which remains proprietary to Core Epoch LLC.
+This index is [Apache-2.0](LICENSE). Each repository's licenses (see its `LICENSE`, any `NOTICE` file, and any bundled third-party license files) cover the published repository files only and grant no rights in Kenosis or Kenosis Runtime, which remain proprietary to Core Epoch LLC.
